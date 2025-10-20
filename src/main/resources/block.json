@@ -1,0 +1,21 @@
+{
+  "ReturnStmt": {
+    "value": "ReturnBlockDef.class.getName()",
+    "field": [
+      {
+        "modifiers": "modifier"
+      },
+      {
+        "isInterface": "classType"
+      }
+    ],
+    "statement": [
+      {
+        "annotations": "annotations"
+      },
+      {
+        "MarkerAnnotationExpr": "annotations"
+      }
+    ]
+  }
+}
